@@ -42,12 +42,12 @@
 > ✍️ I write on **[DEV.to](https://dev.to/varshithvhegde)** — follow me there for more!
 
 <!-- BLOG-POST-LIST:START -->
+- [12,000 Reactions to Deleting It: What Went Wrong With Anthropic&#39;s New Language](https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h)
 - [How I Run Two Free Products With 25k+ Users on a $20 Bill](https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00)
 - [9 Best LLM Gateways](https://dev.to/varshithvhegde/9-best-llm-gateways-2hmj)
 - [8 Best MCP Gateways](https://dev.to/varshithvhegde/8-best-mcp-gateways-4ddf)
 - [Top 7 Best Agent Gateways](https://dev.to/varshithvhegde/top-7-best-agent-gateways-lhi)
 - [Codex Was Torching Your SSD and Nobody Noticed for Months](https://dev.to/varshithvhegde/codex-was-torching-your-ssd-and-nobody-noticed-for-months-4c5h)
-- [The Most Embarrassing Private Key in Web PKI History](https://dev.to/varshithvhegde/the-most-embarrassing-private-key-in-web-pki-history-f9b)
 <!-- BLOG-POST-LIST:END -->
 
 ## 💻 Tech Stack
